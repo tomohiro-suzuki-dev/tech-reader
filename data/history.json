@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:49:00.098607+00:00",
+  "updated_at": "2026-12-02T15:23:56.108375+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -943,6 +943,17 @@
       "published": "2026-12-01T15:44:32+09:00",
       "delivered_at": "2026-12-01T17:48:51.909531+09:00",
       "message_id": "1577245104823869511"
+    },
+    {
+      "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+      "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+      "source": "Publickey",
+      "category": "",
+      "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...",
+      "theme": "work",
+      "published": "2026-12-03T00:55:58+09:00",
+      "delivered_at": "2026-12-03T00:23:50.940274+09:00",
+      "message_id": "1577706885094838363"
     }
   ]
 }
