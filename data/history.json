@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:23:56.108375+00:00",
+  "updated_at": "2026-12-03T20:02:28.091494+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -954,6 +954,17 @@
       "published": "2026-12-03T00:55:58+09:00",
       "delivered_at": "2026-12-03T00:23:50.940274+09:00",
       "message_id": "1577706885094838363"
+    },
+    {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "title": "How we measure alignment",
+      "source": "OpenAI News",
+      "category": "",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "theme": "ai",
+      "published": "2026-12-03T21:00:00+09:00",
+      "delivered_at": "2026-12-04T05:02:20.444004+09:00",
+      "message_id": "1578139368067965051"
     }
   ]
 }
