@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:01:05.606687+00:00",
+  "updated_at": "2026-12-07T00:52:46.361747+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -965,6 +965,17 @@
       "published": "2026-12-03T21:00:00+09:00",
       "delivered_at": "2026-12-04T05:02:20.444004+09:00",
       "message_id": "1578139368067965051"
+    },
+    {
+      "url": "https://zenn.dev/laiken/articles/20261207-tech-watch",
+      "title": "Tech Watch 2026-12-07: エージェントの境界と測定",
+      "source": "Zenn LLM",
+      "category": "",
+      "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: ファイル整理のエージェントに、秘密の鍵を見せずに作業だけ任せる。その境界をどう作るかが気になった。モデルが賢くなれば、許可の設計も簡単になるのだろうか。 Claude Code v2.1.337 Claude Code v2.1.337 は、実行中のスキルを背後で動かす操作や、MCPサーバーの内蔵判定をフックに渡す機能を追加した。コンパクション後の状態保持やサ…",
+      "theme": "ai",
+      "published": "2026-12-07T06:10:15+09:00",
+      "delivered_at": "2026-12-07T09:52:44.085880+09:00",
+      "message_id": "1579299594376847374"
     }
   ]
 }
