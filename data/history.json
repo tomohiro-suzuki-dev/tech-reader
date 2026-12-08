@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:52:46.361747+00:00",
+  "updated_at": "2026-12-08T06:19:42.455959+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -976,6 +976,17 @@
       "published": "2026-12-07T06:10:15+09:00",
       "delivered_at": "2026-12-07T09:52:44.085880+09:00",
       "message_id": "1579299594376847374"
+    },
+    {
+      "url": "https://www.infoq.com/jp/news/2026/12/openai-gpt-live/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "OpenAI、継続的で状態を保持する音声対話を実現するGPT-Liveのアーキテクチャを公開",
+      "source": "InfoQ Japan",
+      "category": "",
+      "summary": "OpenAIは最近、GPT-Liveの技術的解説を公開した。その中で、継続的な音声対話を維持しながら、遅延に敏感なメディア処理と一般的なアプリケーション処理を分離するためにシステムをどのように設計したかを説明している。リアルタイム処理経路にはメディアパイプラインと推論ループが含まれる一方、委任処理、ツール利用、データ永続化、その他のアプリケーションロジックは、非同期のRPC境界の背後で実行される。 By Eran Stiller Tr…",
+      "theme": "work",
+      "published": "2026-12-08T10:30:00+09:00",
+      "delivered_at": "2026-12-08T15:19:37.223495+09:00",
+      "message_id": "1579744247731585126"
     }
   ]
 }
