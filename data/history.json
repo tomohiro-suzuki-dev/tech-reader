@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:59:21.783139+00:00",
+  "updated_at": "2026-12-10T08:01:38.303997+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -998,6 +998,17 @@
       "published": "2026-12-08T06:46:56+09:00",
       "delivered_at": "2026-12-09T12:59:17.494196+09:00",
       "message_id": "1580071318609727604"
+    },
+    {
+      "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+      "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+      "source": "Publickey",
+      "category": "",
+      "summary": "米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...",
+      "theme": "work",
+      "published": "2026-12-10T00:50:49+09:00",
+      "delivered_at": "2026-12-10T17:01:34.176626+09:00",
+      "message_id": "1580494680246714399"
     }
   ]
 }
