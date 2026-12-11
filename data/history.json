@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:01:38.303997+00:00",
+  "updated_at": "2026-12-11T09:32:58.025518+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1009,6 +1009,17 @@
       "published": "2026-12-10T00:50:49+09:00",
       "delivered_at": "2026-12-10T17:01:34.176626+09:00",
       "message_id": "1580494680246714399"
+    },
+    {
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Investing in San Francisco",
+      "source": "OpenAI News",
+      "category": "",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "theme": "ai",
+      "published": "2026-12-11T00:00:00+09:00",
+      "delivered_at": "2026-12-11T18:32:52.815377+09:00",
+      "message_id": "1580880046665629807"
     }
   ]
 }
