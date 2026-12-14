@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:04:20.756106+00:00",
+  "updated_at": "2026-12-14T08:27:08.392584+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1020,6 +1020,17 @@
       "published": "2026-12-11T00:00:00+09:00",
       "delivered_at": "2026-12-11T18:32:52.815377+09:00",
       "message_id": "1580880046665629807"
+    },
+    {
+      "url": "https://zenn.dev/yohakucode/articles/office-files-for-copilot",
+      "title": "生成AI時代のオフィスファイルの管理方法について考えてみた",
+      "source": "Zenn 生成AI",
+      "category": "",
+      "summary": "Microsoft 365 Copilot Chat で Work IQ をオンにすると、社内のメールやチャット、ファイルまで探して答えてくれます。便利になった一方で、共有の場所に上げた資料は人が開いて読むだけのものではなくなり、そのファイルを開ける人みんなの Copilot が答えを作るときの材料にもなります。公開範囲や内容を、今までより一層意識する必要が出てきたと感じています。 先日、X にこんなポストをしました。 この記事では、…",
+      "theme": "ai",
+      "published": "2026-12-14T16:37:26+09:00",
+      "delivered_at": "2026-12-14T17:27:02.943943+09:00",
+      "message_id": "1581950644691009607"
     }
   ]
 }
