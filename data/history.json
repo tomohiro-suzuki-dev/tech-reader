@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:27:08.392584+00:00",
+  "updated_at": "2026-12-15T14:32:04.134224+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1031,6 +1031,17 @@
       "published": "2026-12-14T16:37:26+09:00",
       "delivered_at": "2026-12-14T17:27:02.943943+09:00",
       "message_id": "1581950644691009607"
+    },
+    {
+      "url": "https://martinfowler.com/fragments/2026-12-15.html",
+      "title": "Fragments: December 15",
+      "source": "Martin Fowler",
+      "category": "",
+      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian pe…",
+      "theme": "work",
+      "published": "2026-12-15T23:29:00+09:00",
+      "delivered_at": "2026-12-15T23:31:57.884288+09:00",
+      "message_id": "1582404874782642369"
     }
   ]
 }
