@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:52:43.387666+00:00",
+  "updated_at": "2026-12-17T00:42:48.857947+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1053,6 +1053,17 @@
       "published": "2026-12-16T17:23:26+09:00",
       "delivered_at": "2026-12-16T17:52:39.224511+09:00",
       "message_id": "1582681863267291298"
+    },
+    {
+      "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+      "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+      "source": "Publickey",
+      "category": "",
+      "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...",
+      "theme": "work",
+      "published": "2026-12-17T00:28:18+09:00",
+      "delivered_at": "2026-12-17T09:42:40.283873+09:00",
+      "message_id": "1582920955196481730"
     }
   ]
 }
