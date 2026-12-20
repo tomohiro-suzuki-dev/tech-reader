@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:50:04.566052+00:00",
+  "updated_at": "2026-12-20T22:06:01.037864+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1075,6 +1075,17 @@
       "published": "2026-12-18T02:00:00+09:00",
       "delivered_at": "2026-12-18T07:38:47.044763+09:00",
       "message_id": "1583252151667523735"
+    },
+    {
+      "url": "https://zenn.dev/uguisu_blog/articles/3e942015db0f7c",
+      "title": "AIとの共同作業〜「見た目のための見た目」との戦い〜",
+      "source": "Zenn 生成AI",
+      "category": "",
+      "summary": "AIを使えば上流工程の「量」は一人でもさばける ただし普通に頼むと「見た目のための見た目」の資料が出てきて、誰も読めない 読める資料にしたいなら読み手の視線とロジックの規則をAIに先に渡しておく うぐいすソリューションズ Advent Calendar 2026の9日目を担当するpiggyです。 去年は「生成AI駆動開発体験記」というタイトルで、人が書いた基本設計を元に実装とテストをClaude Codeに任せた話を書きました。 今年…",
+      "theme": "ai",
+      "published": "2026-12-21T00:46:20+09:00",
+      "delivered_at": "2026-12-21T07:05:55.898061+09:00",
+      "message_id": "1584331047024336968"
     }
   ]
 }
