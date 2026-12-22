@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:10:22.692470+00:00",
+  "updated_at": "2026-12-22T23:38:42.276378+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1097,6 +1097,17 @@
       "published": "2026-12-22T05:38:00+09:00",
       "delivered_at": "2026-12-22T10:10:15.366461+09:00",
       "message_id": "1584739836785459281"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "Simon Willison",
+      "category": "",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capa…",
+      "theme": "ai",
+      "published": "2026-12-22T08:47:39+09:00",
+      "delivered_at": "2026-12-23T08:38:36.637380+09:00",
+      "message_id": "1585079146353266830"
     }
   ]
 }
