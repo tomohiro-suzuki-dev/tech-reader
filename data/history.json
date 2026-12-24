@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:37:57.587810+00:00",
+  "updated_at": "2026-12-24T23:19:50.325495+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1119,6 +1119,17 @@
       "published": "2026-12-24T00:37:03+09:00",
       "delivered_at": "2026-12-24T08:37:52.909127+09:00",
       "message_id": "1585441358796038186"
+    },
+    {
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "source": "OpenAI News",
+      "category": "",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "theme": "ai",
+      "published": "2026-12-23T09:00:00+09:00",
+      "delivered_at": "2026-12-25T08:19:45.393412+09:00",
+      "message_id": "1585799178691420181"
     }
   ]
 }
