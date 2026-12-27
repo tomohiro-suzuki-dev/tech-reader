@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:42:48.480404+00:00",
+  "updated_at": "2026-12-27T22:45:12.653050+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1130,6 +1130,17 @@
       "published": "2026-12-23T09:00:00+09:00",
       "delivered_at": "2026-12-25T08:19:45.393412+09:00",
       "message_id": "1585799178691420181"
+    },
+    {
+      "url": "https://zenn.dev/50s_zerotohero/articles/3ce44dce7358b6",
+      "title": "LLMのニューロンは読めるのか？ Qwen3のニューロンを1つ止めてみた",
+      "source": "Zenn 生成AI",
+      "category": "",
+      "summary": "野球選手のデイビー・ロープス（Davey Lopes）の名前を入れて、手元のLLM、Qwen3-4Bに英文の続きを書かせてみました。 「デイビー・ロープスの主な競技は……」に続いたのは、正しく baseball（野球）。ところが、モデルの中のニューロンをたった1つ止めると、同じ英文の続きが golf（ゴルフ） に変わりました。 同じ箇所に別の野球選手、マリアノ・リベラ（Mariano Rivera）の名前を入れると、どうなるでしょうか…",
+      "theme": "ai",
+      "published": "2026-12-27T19:43:13+09:00",
+      "delivered_at": "2026-12-28T07:45:08.299926+09:00",
+      "message_id": "1586877628646822009"
     }
   ]
 }
