@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:45:12.653050+00:00",
+  "updated_at": "2026-12-29T02:08:26.243414+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1141,6 +1141,17 @@
       "published": "2026-12-27T19:43:13+09:00",
       "delivered_at": "2026-12-28T07:45:08.299926+09:00",
       "message_id": "1586877628646822009"
+    },
+    {
+      "url": "https://www.infoq.com/jp/news/2026/12/pinterest-cdc-db-ingestion/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title": "Pinterest社、CDC活用でデータベースの遅延を24時間から15分に短縮",
+      "source": "InfoQ Japan",
+      "category": "",
+      "summary": "Pinterest社は、従来のバッチベースシステムの課題を解消し、リアルタイムでのデータ利用を強化するため、次世代型のデータベースインジェスションフレームワークを導入した。従来のインフラでは、複数のパイプラインを個別に運用し、全件を対象としたバッチ処理を行っていた結果、高い遅延や運用の複雑化、非効率なリソース利用といった問題が生じていた。分析や機械学習、製品機能などの重要なユースケースが迅速かつ信頼できるデータの確保を必要としていたこ…",
+      "theme": "work",
+      "published": "2026-12-28T14:30:00+09:00",
+      "delivered_at": "2026-12-29T11:08:19.479388+09:00",
+      "message_id": "1587291158164545630"
     }
   ]
 }
