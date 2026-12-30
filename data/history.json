@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:08:26.243414+00:00",
+  "updated_at": "2026-12-30T00:03:24.687971+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1152,6 +1152,17 @@
       "published": "2026-12-28T14:30:00+09:00",
       "delivered_at": "2026-12-29T11:08:19.479388+09:00",
       "message_id": "1587291158164545630"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "title": "Datasette video advent calendar retrospective",
+      "source": "Simon Willison",
+      "category": "",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made th…",
+      "theme": "ai",
+      "published": "2026-12-30T05:24:35+09:00",
+      "delivered_at": "2026-12-30T09:03:20.436763+09:00",
+      "message_id": "1587622085381980272"
     }
   ]
 }
