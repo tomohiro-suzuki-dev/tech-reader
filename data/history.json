@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:16:44.963134+00:00",
+  "updated_at": "2026-12-31T23:58:01.178743+00:00",
   "delivered": [
     {
       "url": "https://simonwillison.net/2026/Aug/4/minimax-h3-mlx/#atom-everything",
@@ -1174,6 +1174,17 @@
       "published": "2026-12-30T22:05:36+09:00",
       "delivered_at": "2026-12-31T09:16:40.205591+09:00",
       "message_id": "1587987828946632765"
+    },
+    {
+      "url": "https://zenn.dev/aifacwac/articles/bc3d68a6c29a83",
+      "title": "48GiB GPUで30B級QLoRAはどこまで回るか — Qwen3-32B NF4のVRAM・速度を実測",
+      "source": "Zenn LLM",
+      "category": "",
+      "summary": "48GiB GPUで Qwen3-32BのNF4 QLoRA（r=16・seq 1024・grad_accum 8）が完走。ピークreservedは 26.71GiB（nvidia-smi最大 28,236MiB）で、48GiBのうち約20GiBを残す 速度は step 113.43秒（8,192トークン/step ＝ 72.2 tok/s）。Qwen3-8Bは27.79秒（294.8 tok/s）で、重みサイズ比どおり約4.08倍の…",
+      "theme": "ai",
+      "published": "2027-01-01T07:45:48+09:00",
+      "delivered_at": "2027-01-01T08:57:55.984730+09:00",
+      "message_id": "1588345501340672031"
     }
   ]
 }
